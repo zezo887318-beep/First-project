@@ -1,0 +1,86 @@
+body{
+    background-color: hsl(214, 58%, 90%);
+}
+#main{
+    background-color: #ffffff;
+    margin: 100px auto;
+    max-width: 400px;
+    height: 300px;
+    border-radius: 10px;
+    padding: 20px;
+    position: relative;
+
+}
+span{
+    
+    font-size: 20px;
+    right: 3%;
+    top: 3%;
+    border:1px solid rgba(148, 255, 173, 0.732);
+    background-color: rgba(148, 255, 173, 0.732);
+    padding: 5px;
+    position: absolute;
+    border-radius: 10px;
+    color: rgb(0, 156, 23);
+    font:bold 15px Arial, sans-serif;
+}
+h1{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 50px;
+
+}
+h3{  text-align: center;
+    font-size: 20px;
+    margin-top: 20px;
+}
+h5{  text-align: center;
+    font-size: 15px;
+    
+    /*margin-top: 2px;*/
+}
+#ii{
+   background-color: rgb(56, 56, 172);
+    margin-top: 20px;
+    margin-right: 10%;
+    text-align: center;
+    border:1px solid rgb(56, 56, 172);
+    color: white;
+    width: 80%;
+    height: 15%;
+    margin-top: 40px;
+    border-radius: 10px;
+    font:bold 15px Arial, sans-serif;
+}
+#i{
+    background-color: rgb(219, 225, 248);
+    color: rgb(0, 0, 0);
+    left: 3%;
+    top: 3%;
+    border:1px solid #ffffff;
+    width:20%;
+    height: 10%;
+    border-radius: 10px;
+    position: absolute;
+    font:bold 15px Arial, sans-serif;
+}
+.busy{
+    color: rgb(255, 0, 0);
+
+}
+#stuat.busy{
+    color: rgb(255, 0, 0);
+   background-color: rgb(255, 152, 152);
+   border:1px solid #ff0000;
+   .busy{
+    color: rgb(255, 0, 0);
+   }
+}
+
+.body{
+    background-color: rgb(13, 12, 17);
+    #main.main2{
+    background-color: rgb(41, 40, 43);
+    color: rgb(255, 255, 255);
+    }
+}
